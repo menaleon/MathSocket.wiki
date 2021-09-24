@@ -1,1 +1,4 @@
-Pendiente
+# Distribución de Arquitectura del Proyecto
+### Para la realización del juego se realiza una comunicación entre dos jugadores a través de sockets. Cada jugador posee un rol, pues uno inicia el juego y se convierte en servidor y el otro se conecta siendo el cliente. Esta relación se encuentra más detallada en el siguiente diagrama.
+![Diagrama de Arquitectura](https://github.com/menaleon/MathSocket/blob/master/Im%C3%A1genes%20Wiki/Diagrama%20-Arquitectura.png)
+### Como podemos observar, cada una de estos componentes principales posee funcionalidades, como la comunicación entre ellas, la capacidad de generar su interfaz, el manejo de una sola instancia de sí misma y muy importante la lógica del juego. Es importante mencionar que ambas se apoyan en una clase externa que genera la interfaz del propio juego y además el seridor hace uso de una lista doblemente enlazada para generar su propio tablero con casillas personalizadas.
