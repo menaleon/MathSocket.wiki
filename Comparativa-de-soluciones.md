@@ -10,7 +10,7 @@ Una vez descartado el método paint(), se decidió probar una matriz de botones 
 
 ### Opción 3: matriz de JLabels ###
 
-Los componentes JLabel de Swing son prácticos para posicionar imágenes individuales y, de hecho, estos se utilizaron para la ventana de inicio. Además, al modelar el tablero de 16 casillas también se obtuvieron buenos resultados, esta vez en formato de matriz, para automatizar la colocación de imágenes. Además, al utilizar estos componentes, la interfaz cobró un nuevo aspecto, mucho mejor en términos de estética y estilo. Al cumplir tanto los requerimientos de funcionalidad así como los criterios estéticos establecidos por los programadores, se consideró como la mejor opción y por ello se decidió implementarla.
+Los componentes JLabel de Swing son prácticos para posicionar imágenes individuales y, de hecho, estos se utilizaron para la ventana de inicio. Además, al modelar el tablero de 16 casillas también se obtuvieron buenos resultados en formato de matriz, para automatizar la colocación de imágenes. Además, al utilizar estos componentes, la interfaz cobró un nuevo aspecto, mucho mejor en términos de estética y estilo. Al cumplir los requerimientos de funcionalidad así como los criterios estéticos establecidos por los programadores, se consideró como la mejor opción y por ello se decidió implementarla.
 
 
 
